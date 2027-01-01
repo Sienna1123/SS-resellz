@@ -48,6 +48,8 @@ button{font:inherit;cursor:pointer}
 .checkout{width:min(440px,100%);background:#17111a;border:1px solid var(--pink);border-radius:14px;padding:25px;box-shadow:0 0 50px #ff4fb744;position:relative}
 .checkout h2{margin:0 35px 8px 0}.checkout p{color:#cfc2ce;line-height:1.5}
 .checkout-total{font-size:2rem;font-weight:900;color:var(--pink2);margin:18px 0}
+.payment-contact{font-size:1.2rem;font-weight:700;margin-top:18px}
+.payment-contact a{display:inline-block;font-size:1.5rem;font-weight:900;color:var(--pink2);margin-top:5px}
 .pay-option{display:block;width:100%;padding:14px;margin:10px 0;border:1px solid #ffffff35;border-radius:7px;background:#24202a;color:#fff;font-weight:800;text-align:center}
 .pay-option:disabled{opacity:.55;cursor:not-allowed}
 .close{position:absolute;right:15px;top:12px;border:0;background:none;color:#fff;font-size:1.5rem}
@@ -88,9 +90,7 @@ button{font:inherit;cursor:pointer}
     <h2 id="checkoutTitle">Vendor</h2>
     <p>Review your selected vendor category.</p>
     <div class="checkout-total" id="checkoutPrice">$0</div>
-    <button class="pay-option" type="button" disabled>Apple Pay · Not connected</button>
-    <button class="pay-option" type="button" disabled>Cash App · Not connected</button>
-    <p class="demo-note">Checkout preview only. No payment is collected or sent. A real store needs a payment provider account set up by an eligible account holder, plus verified product sourcing and clear refund terms.</p>
+    <p class="payment-contact">Payment contact:<br><a href="tel:+17203871938">(720) 387-1938</a></p>
   </div>
 </div>
 <script>
